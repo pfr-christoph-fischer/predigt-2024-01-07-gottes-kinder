@@ -10,9 +10,9 @@ series: Epiphaniaszeit 2024
 summary: "Wie immer ist viel los. Viele Aufreger treiben uns um. Was wäre, wenn uns stattdessen der Geist Gottes treiben würde? Was ist denn sein Anliegen für Gäufelden 2024?"
 source: pfarrplaner
 source_id: "25@planer.pfarr.tools"
-cover: cover.
+cover: gottes-kinder.jpg
 cover_alt: "Titelbild zur Predigt \"Gottes Kinder\"."
-audio: audio.mp3
+audio: gottes-kinder.mp3
 audio_duration: "9:11"
 legacy_id: 423
 events:
